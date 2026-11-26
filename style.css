@@ -7,3 +7,125 @@
     font-family: 'Scotch Text Ltlt';
     src: url('..fonts/ScotchTextComp-Ltlt.ttf') format('truetype');
 }
+
+body {
+    margin: 0px;
+}
+
+.landing {
+    display: flex;
+    width: 1440px;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.navbar {
+    position: sticky;
+    display: flex;
+    width: 1440px;
+    padding: 18px 45px;
+    justify-content: space-between;
+    align-items: center;
+
+    background: var(--Colors-blue-300, #84ADCE);
+}
+
+.navTitle {
+    width: 141px;
+    height: 34px;
+    flex-shrink: 0;
+
+    color: #600E01;
+    font-family: Inter;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 33px; /* 150% */
+
+    text-decoration: none;
+}
+
+.navContainer {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+    list-style-type: none;
+}
+
+.navButton {
+    display: flex;
+    width: 98px;
+    padding: 8px 14px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+    border-radius: 2px;
+    background: linear-gradient(90deg, rgba(255, 170, 0, 0.00) 0%, rgba(255, 189, 77, 0.00) 50%, rgba(255, 170, 0, 0.00) 100%);
+
+    /* Shadow/xs */
+    box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+
+}
+
+.navButton a {
+    text-decoration: none;
+    color: #600E01;
+}
+
+.navText {
+    font-family: Inter;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 21px; /* 150% */
+}
+
+.signForm {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sign {
+    display: flex;
+    align-items: flex-start;
+    border-radius: 2px;
+}
+
+.signIn {
+    display: flex;
+    padding: 8px 14px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    border-radius: 2px;
+    border: 1px solid #0F1C26;
+    background: var(--Colors-neutral-300, #D7CEC7);
+
+    /* Shadow/xs */
+    box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+
+    color: #0F1C26;
+}
+
+
+.signUp {
+    display: flex;
+    padding: 8px 14px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+
+    border-radius: 2px;
+    border: none;
+    background: #6699C1;
+
+    /* Shadow/xs */
+    box-shadow: 0 1px 2px 0 rgba(16, 24, 40, 0.05);
+    box-shadow: 2px 2px 0 0 #213D1B;
+
+    color: #E7F3DA;
+}
