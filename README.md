@@ -21,10 +21,15 @@ Landing page statis OmahFE yang dibuat dengan HTML, CSS, dan JavaScript tanpa fr
 - Efek hover dan active pada menu navbar, tombol, dan item FAQ.
 - Smooth scroll saat berpindah section lewat navbar.
 
+**Responsivitas**
+
+- Tampilan responsif untuk layar ≤ 1024px: mendukung layar tablet dan kecil dengan `clamp()`, tata letak grid adaptif, serta menu navigasi hamburger interaktif.
+
 ## Penggunaan AI
 
 - **Alat:** Gemini
-- **Bagian:** JavaScript untuk fitur collapsible FAQ
-- **Keperluan:** brainstorming ide dan pendekatan, yaitu cara membuka dan menutup jawaban serta memutar ikon panah saat pertanyaan diklik.
+- **Penggunaan:**
+  - JavaScript untuk fitur collapsible FAQ: brainstorming ide dan pendekatan
+  - Responsivitas: membantu mengonversi ukuran agar sesuai di layar ≤ 1024px untuk penggunaan `clamp()`.
 
 Kode akhir tetap ditulis dan disesuaikan sendiri dengan desain.

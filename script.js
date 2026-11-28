@@ -1,3 +1,19 @@
+//hamburger navbar
+const hamburger = document.querySelector('.hamburger');
+const navContainer = document.querySelector('.navContainer');
+
+hamburger.addEventListener('click', function () {
+    navContainer.classList.toggle("active");
+});
+
+const navButton = document.querySelectorAll(".navButton")
+navButton.forEach((button) => {
+    button.addEventListener("click", () => {
+        navContainer.classList.remove("active");
+    });
+});
+
+
 //collapsible portofolio
 const portoButtonOs = document.getElementById("portoButtonOs");
 const portoComplete = document.getElementById("portoComplete");
