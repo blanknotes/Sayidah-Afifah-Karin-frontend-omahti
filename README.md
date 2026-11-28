@@ -11,9 +11,9 @@ Landing page statis OmahFE yang dibuat dengan HTML, CSS, dan JavaScript tanpa fr
 
 **Interaktivitas JavaScript**
 
-- Accordion FAQ: klik pertanyaan untuk membuka atau menutup jawaban, ikon panah ikut berputar.
+- Accordion FAQ: klik pertanyaan untuk membuka atau menutup jawaban dan ikon panah ikut berputar.
 - Collapsible portofolio: tombol "Show More" menampilkan dan menyembunyikan gambar tambahan.
-- Validasi form Contact Us: form tidak bisa dikirim jika ada kolom yang kosong, dan semua kolom dikosongkan setelah berhasil dikirim.
+- Validasi form Contact Us: form tidak bisa dikirim jika ada kolom yang kosong dan semua kolom dikosongkan setelah berhasil dikirim.
 
 **Animasi visual**
 
